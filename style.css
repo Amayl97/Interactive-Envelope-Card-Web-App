@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: #0D1B2A;
+    color: #F8F5E9;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ============================= */
+/* MAIN CONTAINER */
+/* ============================= */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    min-height: 80vh;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.6);
+    overflow: hidden;
+}
+
+/* Decorative sides */
+.left,
+.right {
+    background: linear-gradient(
+        180deg,
+        rgba(212, 175, 55, 0.05),
+        transparent
+    );
+}
+
+/* ============================= */
+/* CENTER FORM SECTION */
+/* ============================= */
+
+.mid {
+    padding: 50px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.mid h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 28px;
+    font-weight: 600;
+    color: #E9C46A;
+    letter-spacing: 1px;
+}
+
+/* ============================= */
+/* FORM STYLING */
+/* ============================= */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+input,
+textarea {
+    padding: 14px 18px;
+    border-radius: 12px;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    background-color: rgba(255, 255, 255, 0.05);
+    color: #F8F5E9;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+textarea {
+    min-height: 120px;
+    resize: none;
+}
+
+/* Focus effect */
+input:focus,
+textarea:focus {
+    border-color: #D4AF37;
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+}
+
+/* Placeholder color */
+input::placeholder,
+textarea::placeholder {
+    color: rgba(248, 245, 233, 0.5);
+}
+
+/* ============================= */
+/* BUTTON */
+/* ============================= */
+
+button {
+    padding: 14px;
+    border-radius: 12px;
+    border: none;
+    background: linear-gradient(135deg, #D4AF37, #E9C46A);
+    color: #0D1B2A;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(212, 175, 55, 0.3);
+}
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+
+@media (max-width: 900px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .left,
+    .right {
+        display: none;
+    }
+
+    .mid {
+        padding: 40px 20px;
+    }
+}
