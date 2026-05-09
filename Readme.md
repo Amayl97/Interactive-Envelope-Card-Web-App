@@ -1,3 +1,5 @@
+
+
 # Greeting Card Web Application
 
 A web application to create and share personalized greeting cards. While this project started with Eid greetings in mind, it can also be used to send **any type of wishes or personal letters**.
@@ -6,6 +8,7 @@ The application allows users to generate **unique shareable greeting links** tha
 
 
 ---
+
 
 ## Features
 
@@ -120,3 +123,8 @@ Visit the homepage (`index.jsp`) and start creating greeting cards.
 ## License
 
 This project is open-source and intended for **learning and personal use**.
+Images:
+<img width="1440" height="900" alt="Screenshot 2026-05-09 at 8 08 19 PM" src="https://github.com/user-attachments/assets/d121a6ad-51bc-4cf6-a2f1-f5c4e8248cc2" />
+<img width="1440" height="900" alt="Screenshot 2026-05-09 at 8 08 01 PM" src="https://github.com/user-attachments/assets/1e606749-9ab4-4b12-a461-c69003259e81" />
+<img width="1440" height="900" alt="Screenshot 2026-05-09 at 8 06 13 PM" src="https://github.com/user-attachments/assets/2bde890f-1bc8-4bad-b3f0-c25bc7f68192" />
+<img width="1440" height="900" alt="Screenshot 2026-05-09 at 8 05 50 PM" src="https://github.com/user-attachments/assets/2ce5c2f2-a204-40d4-b2d6-cf8614d840e6" />
